@@ -1,0 +1,10 @@
+/* Applied only while the extension is enabled (html[data-no-cinema="on"]). */
+html[data-no-cinema="on"] #cinematics,
+html[data-no-cinema="on"] #cinematics-container,
+html[data-no-cinema="on"] #cinematics-container canvas,
+html[data-no-cinema="on"] ytd-watch-flexy #cinematics,
+html[data-no-cinema="on"] .ytp-cairo-refresh-signature-moments #cinematics {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+}

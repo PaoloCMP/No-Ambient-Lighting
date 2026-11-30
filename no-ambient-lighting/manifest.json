@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "No Ambient Lighting for YouTube",
+  "version": "1.0.0",
+  "description": "Turns off YouTube's ambient lighting glow around the video player.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.youtube.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "css": ["content.css"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_title": "Ambient lighting blocker",
+    "default_popup": "popup.html"
+  }
+}
